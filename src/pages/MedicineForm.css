@@ -1,0 +1,128 @@
+.medicine-form {
+  max-width: 500px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background: #fdfdfd;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.medicine-form h3 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  color: #333;
+  font-size: 1.5rem;
+}
+
+.med-list {
+  margin-bottom: 1.5rem;
+}
+
+.med-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f5f5f5;
+  padding: 0.8rem 1rem;
+  margin-bottom: 0.8rem;
+  border-radius: 8px;
+  transition: 0.2s all ease;
+}
+
+.med-card:hover {
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.med-name {
+  font-weight: 600;
+  color: #222;
+}
+
+.med-details {
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.med-inputs {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  margin-bottom: 1rem;
+}
+
+.med-inputs input {
+  padding: 0.6rem 0.8rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+  outline: none;
+  transition: 0.2s all ease;
+}
+
+.med-inputs input:focus {
+  border-color: #6c63ff;
+  box-shadow: 0 0 8px rgba(108, 99, 255, 0.2);
+}
+
+.timings {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.time-chip {
+  background: #6c63ff;
+  color: #fff;
+  padding: 0.4rem 0.8rem;
+  border-radius: 50px;
+  display: flex;
+  align-items: center;
+  font-size: 0.9rem;
+}
+
+.remove-btn {
+  background: #fff;
+  color: #6c63ff;
+  border: none;
+  margin-left: 0.4rem;
+  border-radius: 50%;
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.2s;
+}
+
+.remove-btn:hover {
+  background: #ffe5e5;
+  color: #ff4d4d;
+}
+
+.add-time {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1.2rem;
+}
+
+.add-time input {
+  flex: 1;
+}
+
+.btn-add-time,
+.btn-add-medicine {
+  padding: 0.6rem 1.2rem;
+  border: none;
+  border-radius: 8px;
+  background: #6c63ff;
+  color: #fff;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.2s all ease;
+}
+
+.btn-add-time:hover,
+.btn-add-medicine:hover {
+  background: #5349d3;
+}

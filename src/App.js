@@ -1,23 +1,49 @@
-import logo from './logo.svg';
-import './App.css';
+import React, { useState } from "react";
+import Dashboard from "./pages/Dashboard";
+import AddVisit from "./pages/AddVisit";
+import Checkup from "./pages/Checkup";
+import History from "./pages/History";
+import "./App.css"; // import the CSS
 
 function App() {
+  const [page, setPage] = useState("dashboard");
+  const [visits, setVisits] = useState([]);
+
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
+    <div className="app">
+      <nav className="navbar">
+        <button
+          className={page === "dashboard" ? "nav-btn active" : "nav-btn"}
+          onClick={() => setPage("dashboard")}
         >
-          Learn React
-        </a>
-      </header>
+          Dashboard
+        </button>
+        <button
+          className={page === "add" ? "nav-btn active" : "nav-btn"}
+          onClick={() => setPage("add")}
+        >
+          Add Visit
+        </button>
+        <button
+          className={page === "checkup" ? "nav-btn active" : "nav-btn"}
+          onClick={() => setPage("checkup")}
+        >
+          Checkups
+        </button>
+        <button
+          className={page === "history" ? "nav-btn active" : "nav-btn"}
+          onClick={() => setPage("history")}
+        >
+          History
+        </button>
+      </nav>
+
+      <div className="page-content">
+        {page === "dashboard" && <Dashboard visits={visits} setVisits={setVisits} />}
+        {page === "add" && <AddVisit visits={visits} setVisits={setVisits} />}
+        {page === "checkup" && <Checkup visits={visits} />}
+        {page === "history" && <History visits={visits} />}
+      </div>
     </div>
   );
 }

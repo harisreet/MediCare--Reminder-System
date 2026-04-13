@@ -1,0 +1,83 @@
+.history-page {
+  max-width: 800px;
+  margin: 20px auto;
+  font-family: Arial, sans-serif;
+}
+
+.history-page h2 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.visit-card {
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 12px 16px;
+  margin-bottom: 16px;
+  background-color: #fafafa;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+.visit-header {
+  font-size: 16px;
+  color: #3498db;
+  margin-bottom: 8px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.visit-date {
+  color: #555;
+  font-size: 14px;
+}
+
+.medicines-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.med-card {
+  padding: 6px 10px;
+  border-left: 4px solid #27ae60;
+  background-color: #f4f4f4;
+  border-radius: 6px;
+}
+
+.med-name {
+  font-weight: bold;
+  color: #333;
+}
+
+.schedule-list {
+  margin-top: 4px;
+  margin-left: 18px;
+  color: #555;
+  font-size: 14px;
+}
+
+.btn-download {
+  margin-top: 20px;
+  padding: 8px 16px;
+  border-radius: 6px;
+  border: none;
+  background-color: #3498db;
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  transition: background-color 0.2s;
+}
+
+.btn-download:hover {
+  background-color: #2c80c9;
+}
+
+.no-visits {
+  text-align: center;
+  color: #777;
+  margin-top: 50px;
+}
